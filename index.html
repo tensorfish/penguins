@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Little Penguin — Mural Sandbox</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas id="stage" aria-label="Interactive hand-inked penguin mural sandbox"></canvas>
+
+    <header class="margin-top" aria-label="Controls guide">
+      <div class="title-mark">
+        <span class="title-dot" aria-hidden="true"></span>
+        <span>LITTLE PENGUIN</span>
+      </div>
+      <div class="hint-line">
+        <span><kbd>A</kbd><kbd>D</kbd> / Click to waddle</span>
+        <span class="sep">·</span>
+        <span><kbd>Space</kbd> Hop &amp; hold to flap-glide</span>
+        <span class="sep">·</span>
+        <span><kbd>S</kbd> Belly-slide</span>
+        <span class="sep">·</span>
+        <span><kbd>E</kbd> Chirp</span>
+      </div>
+    </header>
+
+    <nav class="margin-dock" aria-label="Sandbox tools">
+      <div class="dock-group">
+        <button class="ink-btn is-active" data-tool="walk" aria-pressed="true">WADDLE</button>
+        <button class="ink-btn" data-tool="mound" aria-pressed="false">+ MOUND</button>
+        <button class="ink-btn" data-tool="bowl" aria-pressed="false">+ BOWL</button>
+      </div>
+      <div class="dock-group">
+        <button class="ink-btn" id="btn-chirp" type="button">CHIRP</button>
+        <button class="ink-btn is-active" id="btn-lag" type="button">WASH LAG</button>
+        <button class="ink-btn is-active" id="btn-sound" type="button">SOUND ON</button>
+        <button class="ink-btn" id="btn-reset" type="button">RESET</button>
+      </div>
+    </nav>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
